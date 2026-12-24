@@ -144,7 +144,15 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sarbananda2/resource_surplus">🤝 Resource Surplus</a></h3>
+      <p>SurplusFlow connects donors, NGOs and delivery agents, and tracks surplus items from listing to distribution with photo proof. A two-person project.</p>
+      <p><b>Stack:</b> TypeScript, React, Express, PostgreSQL, Stripe, Firebase Auth</p>
+      <p>
+        <a href="https://github.com/Sarbananda2/resource_surplus"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/theabhishekkk/fenn-drive-cleaner">🧹 Drive Cleaner</a></h3>
       <p>One-click C: and D: cleaner for Windows that removes only rebuildable caches and old temp files. An open-source plugin for Fenn, with tested safety rules.</p>
       <p><b>Stack:</b> Python, Win32 API, PowerShell, pytest</p>
