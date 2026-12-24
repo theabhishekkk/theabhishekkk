@@ -106,11 +106,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sarbananda2/netsage-ai">🌐 NetSage AI</a></h3>
+      <h3>🌐 NetSage AI</h3>
       <p>Network troubleshooting that pairs a deterministic rule engine with LLM reasoning. Co-developed.</p>
       <p><b>Stack:</b> Python, LLMs, Streamlit</p>
       <p>
-        <a href="https://github.com/Sarbananda2/netsage-ai"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+        <img src="https://img.shields.io/badge/Code-private-181717?style=flat-square&logo=github&logoColor=white" alt="Code is in a private repository" />
       </p>
     </td>
     <td width="50%" valign="top">
