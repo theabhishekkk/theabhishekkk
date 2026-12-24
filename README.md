@@ -143,6 +143,16 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/theabhishekkk/fenn-drive-cleaner">🧹 Drive Cleaner</a></h3>
+      <p>One-click C: and D: cleaner for Windows that removes only rebuildable caches and old temp files. An open-source plugin for Fenn, with tested safety rules.</p>
+      <p><b>Stack:</b> Python, Win32 API, PowerShell, pytest</p>
+      <p>
+        <a href="https://github.com/theabhishekkk/fenn-drive-cleaner"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
